@@ -1,7 +1,13 @@
-
 import { Helmet } from "react-helmet-async";
 
 import HeroSection from "./HeroSection";
+import Article1 from "./Article1";
+import Article2 from "./Article2";
+import Article3 from "./Article3";
+import Article4 from "./Article4";
+import Article5 from "./Article5";
+import Article6 from "./Article6";
+import Article7 from "./Article7";
 import GameSection from "./GameSection";
 import ContentSection from "./ContentSection";
 import InternalLinksArticle from "./InternalLinksArticle";
@@ -22,29 +28,20 @@ function Home() {
           content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
         />
 
-        <link
-          rel="canonical"
-          href="https://www.paks75.com/"
-        />
+        <link rel="canonical" href="https://www.paks75.com/" />
 
-      <meta
-  property="og:title"
-  content="Pak75 Game Download APK | Official Pak75 Website"
-/>
-
-      <meta
-  property="og:description"
-  content="Pak75 Game is a fun earning app for beginners. Explore easy gameplay, discover app features, and download Pak75 APK for Android."
-/>
         <meta
-          property="og:url"
-          content="https://www.paks75.com/"
+          property="og:title"
+          content="Pak75 Game Download APK | Official Pak75 Website"
         />
 
         <meta
-          property="og:type"
-          content="website"
+          property="og:description"
+          content="Pak75 Game is a fun earning app for beginners. Explore easy gameplay, discover app features, and download Pak75 APK for Android."
         />
+        <meta property="og:url" content="https://www.paks75.com/" />
+
+        <meta property="og:type" content="website" />
 
         <meta
           property="og:image"
@@ -69,6 +66,14 @@ function Home() {
 
       <main id="main-content">
         <HeroSection />
+        <Article1 />
+        <Article2 />
+        <Article3 />
+        <Article4 />
+        <Article5 />
+        <Article6 />
+        <Article7 />
+       
         <GameSection />
         <ContentSection />
         <InternalLinksArticle />
@@ -78,4 +83,3 @@ function Home() {
 }
 
 export default Home;
-
