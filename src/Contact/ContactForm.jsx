@@ -110,7 +110,7 @@ function ContactForm() {
               />
 
               <span className="break-all text-slate-700">
-                zaarkhan483@gmail.com
+               digitalmasters804@gmail.com
               </span>
             </a>
 
