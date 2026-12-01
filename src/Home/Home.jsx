@@ -1,13 +1,6 @@
 import { Helmet } from "react-helmet-async";
 
 import HeroSection from "./HeroSection";
-import Article1 from "./Article1";
-import Article2 from "./Article2";
-import Article3 from "./Article3";
-import Article4 from "./Article4";
-import Article5 from "./Article5";
-import Article6 from "./Article6";
-import Article7 from "./Article7";
 import GameSection from "./GameSection";
 import ContentSection from "./ContentSection";
 import InternalLinksArticle from "./InternalLinksArticle";
@@ -66,13 +59,7 @@ function Home() {
 
       <main id="main-content">
         <HeroSection />
-        <Article1 />
-        <Article2 />
-        <Article3 />
-        <Article4 />
-        <Article5 />
-        <Article6 />
-        <Article7 />
+       
        
         <GameSection />
         <ContentSection />
